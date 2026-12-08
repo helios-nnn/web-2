@@ -1,0 +1,1286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>One Five | IT Hardware, Peripherals, Networking & Web Engineering — Mauritius</title>
+  <meta name="description" content="One Five (One Five Ltd) in Mauritius: Computer hardware repairs, peripherals procurement, IT infrastructure audits, networking, website development, and business startup & MQA compliance." />
+  <link rel="icon" type="image/png" href="logo-removebg-preview.png" />
+  <style>
+    :root {
+      --bg-main: #07090d;
+      --bg-surface: #0d1118;
+      --bg-card: #121823;
+      --bg-card-hover: #171f2d;
+      --text-primary: #f5f7fa;
+      --text-secondary: #9aa6b8;
+      --text-muted: #6c788b;
+      --accent: #d91b24;
+      --accent-bright: #ff2b35;
+      --accent-glow: rgba(217, 27, 36, 0.22);
+      --border: rgba(255, 255, 255, 0.08);
+      --border-strong: rgba(255, 255, 255, 0.16);
+      --radius: 16px;
+      --max-w: 1200px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg-main);
+      background-image:
+        radial-gradient(circle at 15% 10%, rgba(217, 27, 36, 0.09), transparent 36%),
+        radial-gradient(circle at 85% 35%, rgba(217, 27, 36, 0.06), transparent 40%),
+        linear-gradient(rgba(255, 255, 255, 0.02) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 44px 44px, 44px 44px;
+      color: var(--text-primary);
+      line-height: 1.65;
+      overflow-x: hidden;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    /* Header & Navigation */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(7, 9, 13, 0.86);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-wrap {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0.9rem 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.5rem;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.8rem;
+      font-weight: 800;
+      font-size: 1.15rem;
+      letter-spacing: -0.01em;
+    }
+
+    .brand-logo-pill {
+      background: #ffffff;
+      padding: 5px 12px;
+      border-radius: 10px;
+      height: 44px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    }
+
+    .brand-logo-pill img {
+      height: 100%;
+      width: auto;
+    }
+
+    .brand-wordmark span {
+      color: var(--accent);
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 1.65rem;
+      font-size: 0.93rem;
+      font-weight: 500;
+      color: var(--text-secondary);
+    }
+
+    nav a:hover {
+      color: var(--text-primary);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.78rem 1.4rem;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 0.93rem;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: all 0.2s ease;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #ffffff;
+      box-shadow: 0 8px 24px var(--accent-glow);
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-bright);
+      transform: translateY(-2px);
+    }
+
+    .btn-outline {
+      background: rgba(255, 255, 255, 0.03);
+      border-color: var(--border-strong);
+      color: var(--text-primary);
+    }
+
+    .btn-outline:hover {
+      background: rgba(255, 255, 255, 0.08);
+      border-color: rgba(255, 255, 255, 0.28);
+    }
+
+    /* Hero */
+    .hero {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 4.75rem 1.5rem 4rem;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 3rem;
+      align-items: center;
+    }
+
+    .pill-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.38rem 0.95rem;
+      border-radius: 999px;
+      background: rgba(217, 27, 36, 0.12);
+      border: 1px solid rgba(217, 27, 36, 0.38);
+      color: #ff6e75;
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      margin-bottom: 1.25rem;
+    }
+
+    .pulse-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent-bright);
+      box-shadow: 0 0 10px var(--accent-bright);
+    }
+
+    h1 {
+      font-size: clamp(2.25rem, 4.4vw, 3.6rem);
+      line-height: 1.09;
+      font-weight: 850;
+      letter-spacing: -0.025em;
+      margin-bottom: 1.25rem;
+    }
+
+    h1 span {
+      color: var(--accent);
+    }
+
+    .hero-sub {
+      color: var(--text-secondary);
+      font-size: 1.08rem;
+      max-width: 58ch;
+      margin-bottom: 2rem;
+    }
+
+    .hero-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.9rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .hero-metrics {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.25rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+    }
+
+    .metric strong {
+      display: block;
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .metric span {
+      font-size: 0.84rem;
+      color: var(--text-secondary);
+    }
+
+    .hero-stack {
+      position: relative;
+      display: grid;
+      gap: 1rem;
+    }
+
+    .hero-main-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: 0 28px 70px rgba(0, 0, 0, 0.65);
+    }
+
+    .hero-main-card img {
+      width: 100%;
+      height: 310px;
+      object-fit: cover;
+    }
+
+    .hero-card-bar {
+      padding: 1rem 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 0.86rem;
+      color: var(--text-secondary);
+      background: var(--bg-surface);
+      border-top: 1px solid var(--border);
+    }
+
+    .hero-sub-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+    }
+
+    .mini-hw-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+      padding: 0.65rem;
+    }
+
+    .mini-hw-card img {
+      width: 64px;
+      height: 64px;
+      border-radius: 8px;
+      object-fit: cover;
+      flex-shrink: 0;
+    }
+
+    .mini-hw-card strong {
+      display: block;
+      font-size: 0.88rem;
+      color: var(--text-primary);
+    }
+
+    .mini-hw-card span {
+      font-size: 0.78rem;
+      color: var(--text-secondary);
+    }
+
+    /* Capability Strip */
+    .strip {
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      background: rgba(13, 17, 24, 0.75);
+      padding: 1.1rem 1.5rem;
+    }
+
+    .strip-inner {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 1rem 2rem;
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    .strip-inner span b {
+      color: var(--accent);
+      margin-right: 0.35rem;
+    }
+
+    /* Common Section Layout */
+    section {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 4.5rem 1.5rem;
+    }
+
+    .section-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 1rem;
+      margin-bottom: 2.25rem;
+    }
+
+    .section-kicker {
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #ff6e75;
+      margin-bottom: 0.45rem;
+    }
+
+    .section-header h2 {
+      font-size: clamp(1.75rem, 3.2vw, 2.45rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    .section-header p {
+      color: var(--text-secondary);
+      max-width: 56ch;
+      font-size: 0.98rem;
+    }
+
+    /* Filter Tabs */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.65rem;
+      margin-bottom: 2rem;
+    }
+
+    .filter-btn {
+      padding: 0.58rem 1.15rem;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: var(--bg-surface);
+      color: var(--text-secondary);
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .filter-btn.active,
+    .filter-btn:hover {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+
+    /* Service Cards */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .service-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.22s ease, border-color 0.22s ease, background 0.22s ease;
+    }
+
+    .service-card:hover {
+      transform: translateY(-5px);
+      border-color: rgba(217, 27, 36, 0.55);
+      background: var(--bg-card-hover);
+    }
+
+    .service-card img {
+      width: 100%;
+      height: 205px;
+      object-fit: cover;
+    }
+
+    .service-body {
+      padding: 1.45rem;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .service-tag {
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: #ff6e75;
+      margin-bottom: 0.45rem;
+    }
+
+    .service-body h3 {
+      font-size: 1.2rem;
+      margin-bottom: 0.6rem;
+    }
+
+    .service-body p {
+      color: var(--text-secondary);
+      font-size: 0.94rem;
+      margin-bottom: 1.1rem;
+      flex: 1;
+    }
+
+    .spec-list {
+      list-style: none;
+      border-top: 1px solid var(--border);
+      padding-top: 0.85rem;
+      display: grid;
+      gap: 0.4rem;
+      font-size: 0.84rem;
+      color: var(--text-secondary);
+    }
+
+    .spec-list li::before {
+      content: "▸ ";
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    /* Hardware Showcase Bento */
+    .bento-grid {
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap: 1.35rem;
+    }
+
+    .bento-item {
+      position: relative;
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: var(--bg-card);
+      min-height: 260px;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+    }
+
+    .bento-item img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0.55;
+      transition: transform 0.4s ease, opacity 0.4s ease;
+    }
+
+    .bento-item:hover img {
+      transform: scale(1.04);
+      opacity: 0.68;
+    }
+
+    .bento-overlay {
+      position: relative;
+      z-index: 2;
+      padding: 1.5rem;
+      background: linear-gradient(to top, rgba(7, 9, 13, 0.96) 15%, rgba(7, 9, 13, 0.25) 100%);
+    }
+
+    .bento-overlay h3 {
+      font-size: 1.18rem;
+      margin-bottom: 0.35rem;
+    }
+
+    .bento-overlay p {
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+    }
+
+    .span-7 { grid-column: span 7; }
+    .span-5 { grid-column: span 5; }
+    .span-4 { grid-column: span 4; }
+    .span-8 { grid-column: span 8; }
+
+    /* Web Building Interactive Showcase */
+    .web-panel {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius);
+      padding: 2rem;
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 2.25rem;
+      align-items: center;
+    }
+
+    .browser-window {
+      background: #090d14;
+      border: 1px solid var(--border-strong);
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55);
+    }
+
+    .browser-top {
+      background: #151c28;
+      padding: 0.7rem 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .dots {
+      display: flex;
+      gap: 0.4rem;
+    }
+
+    .dots span {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+    }
+
+    .dots span:nth-child(1) { background: #ef4444; }
+    .dots span:nth-child(2) { background: #f59e0b; }
+    .dots span:nth-child(3) { background: #10b981; }
+
+    .url-pill {
+      background: rgba(255, 255, 255, 0.05);
+      padding: 0.25rem 0.85rem;
+      border-radius: 6px;
+      font-size: 0.78rem;
+      color: var(--text-secondary);
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+
+    .browser-window img {
+      width: 100%;
+      height: 270px;
+      object-fit: cover;
+    }
+
+    .web-features {
+      display: grid;
+      gap: 1rem;
+      margin: 1.35rem 0 1.65rem;
+    }
+
+    .web-feat {
+      padding: 0.9rem 1.05rem;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+
+    .web-feat strong {
+      display: block;
+      font-size: 0.96rem;
+      margin-bottom: 0.2rem;
+    }
+
+    .web-feat span {
+      font-size: 0.86rem;
+      color: var(--text-secondary);
+    }
+
+    /* Workflow Steps */
+    .process-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 1.25rem;
+    }
+
+    .step-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.5rem;
+    }
+
+    .step-num {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      background: rgba(217, 27, 36, 0.16);
+      border: 1px solid rgba(217, 27, 36, 0.4);
+      color: #ff6e75;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 1rem;
+    }
+
+    .step-card h3 {
+      font-size: 1.08rem;
+      margin-bottom: 0.45rem;
+    }
+
+    .step-card p {
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+    }
+
+    /* FAQ Accordion */
+    .faq-list {
+      display: grid;
+      gap: 0.85rem;
+    }
+
+    details {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.1rem 1.35rem;
+    }
+
+    details[open] {
+      border-color: rgba(217, 27, 36, 0.45);
+    }
+
+    summary {
+      font-weight: 650;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    summary::-webkit-details-marker {
+      display: none;
+    }
+
+    summary::after {
+      content: "+";
+      color: var(--accent);
+      font-size: 1.3rem;
+      font-weight: 700;
+    }
+
+    details[open] summary::after {
+      content: "−";
+    }
+
+    details p {
+      margin-top: 0.75rem;
+      color: var(--text-secondary);
+      font-size: 0.93rem;
+    }
+
+    /* Contact Section */
+    .contact-grid {
+      background: linear-gradient(145deg, rgba(217, 27, 36, 0.14), rgba(18, 24, 35, 0.98));
+      border: 1px solid rgba(217, 27, 36, 0.35);
+      border-radius: var(--radius);
+      padding: 2.5rem;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2.5rem;
+    }
+
+    .contact-details {
+      list-style: none;
+      display: grid;
+      gap: 0.9rem;
+      margin-top: 1.5rem;
+      font-size: 0.95rem;
+      color: var(--text-secondary);
+    }
+
+    .contact-details strong {
+      color: var(--text-primary);
+      display: block;
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .inquiry-form {
+      background: rgba(7, 9, 13, 0.65);
+      border: 1px solid var(--border-strong);
+      border-radius: 12px;
+      padding: 1.5rem;
+      display: grid;
+      gap: 0.95rem;
+    }
+
+    .field {
+      display: grid;
+      gap: 0.35rem;
+    }
+
+    .field label {
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+    }
+
+    .field input,
+    .field select,
+    .field textarea {
+      width: 100%;
+      padding: 0.72rem 0.9rem;
+      border-radius: 8px;
+      border: 1px solid var(--border-strong);
+      background: var(--bg-card);
+      color: var(--text-primary);
+      font-family: inherit;
+      font-size: 0.93rem;
+    }
+
+    .field input:focus,
+    .field select:focus,
+    .field textarea:focus {
+      outline: none;
+      border-color: var(--accent);
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      background: var(--bg-surface);
+      padding: 2.5rem 1.5rem;
+      color: var(--text-secondary);
+      font-size: 0.88rem;
+    }
+
+    .footer-wrap {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.25rem;
+    }
+
+    @media (max-width: 920px) {
+      .hero,
+      .web-panel,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+      .span-7, .span-5, .span-4, .span-8 {
+        grid-column: span 12;
+      }
+      nav {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="nav-wrap">
+      <a href="#" class="brand">
+        <div class="brand-logo-pill">
+          <img src="logo-removebg-preview.png" alt="One Five Logo" />
+        </div>
+        <div class="brand-wordmark">One <span>Five</span></div>
+      </a>
+
+      <nav>
+        <a href="#services">Services</a>
+        <a href="#hardware">Hardware & Peripherals</a>
+        <a href="#web">Web Engineering</a>
+        <a href="#process">How We Work</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-primary">Contact One Five</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div>
+        <div class="pill-badge">
+          <span class="pulse-dot"></span>
+          Belle Rose, Quatre Bornes • Mauritius
+        </div>
+        <h1>Hardware, Networks &amp; Websites Built Right by <span>One Five</span>.</h1>
+        <p class="hero-sub">
+          One Five (One Five Ltd) delivers hands-on computer hardware repairs, peripherals procurement,
+          IT infrastructure audits, networking, custom website development, marketing, compliance,
+          and business startup support across Mauritius.
+        </p>
+        <div class="hero-cta-row">
+          <a href="#services" class="btn btn-primary">Explore Capabilities</a>
+          <a href="mailto:hello@onefive.solutions" class="btn btn-outline">hello@onefive.solutions</a>
+        </div>
+        <div class="hero-metrics">
+          <div class="metric">
+            <strong>Hardware &amp; Lab</strong>
+            <span>Component diagnostics &amp; repairs</span>
+          </div>
+          <div class="metric">
+            <strong>Net &amp; Cloud</strong>
+            <span>Audits, cabling, DNS &amp; M365</span>
+          </div>
+          <div class="metric">
+            <strong>Web &amp; Startups</strong>
+            <span>Websites, fire clearance &amp; MQA</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-stack">
+        <div class="hero-main-card">
+          <img
+            src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1100&q=80"
+            alt="Precision motherboard circuitry and computer hardware"
+          />
+          <div class="hero-card-bar">
+            <span><strong>One Five Ltd</strong> • Hardware, Net &amp; Web</span>
+            <span style="color:#ff6e75; font-weight:700;">www.onefive.solutions</span>
+          </div>
+        </div>
+
+        <div class="hero-sub-grid">
+          <div class="mini-hw-card">
+            <img
+              src="https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=400&q=80"
+              alt="Keyboards and workstation peripherals"
+            />
+            <div>
+              <strong>Peripherals &amp; PCs</strong>
+              <span>Workstations, printers &amp; UPS</span>
+            </div>
+          </div>
+          <div class="mini-hw-card">
+            <img
+              src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=400&q=80"
+              alt="Web development code on screen"
+            />
+            <div>
+              <strong>Web Engineering</strong>
+              <span>Fast responsive builds</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Capability Strip -->
+    <div class="strip">
+      <div class="strip-inner">
+        <span><b>01</b> PC &amp; Laptop Repairs</span>
+        <span><b>02</b> Peripherals &amp; Printers</span>
+        <span><b>03</b> IT Audits &amp; Networking</span>
+        <span><b>04</b> Website Development</span>
+        <span><b>05</b> Startups, Fire Clearance &amp; MQA</span>
+      </div>
+    </div>
+
+    <!-- Services with Filter -->
+    <section id="services">
+      <div class="section-header">
+        <div>
+          <div class="section-kicker">What We Do</div>
+          <h2>Core Services</h2>
+        </div>
+        <p>Filter by discipline to inspect our hardware, infrastructure, web development, and corporate consultancy services.</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar">
+        <button class="filter-btn active" data-filter="all">All Capabilities</button>
+        <button class="filter-btn" data-filter="hardware">Hardware &amp; Repairs</button>
+        <button class="filter-btn" data-filter="peripherals">Peripherals &amp; Procurement</button>
+        <button class="filter-btn" data-filter="network">Audits &amp; Networking</button>
+        <button class="filter-btn" data-filter="web">Websites &amp; Marketing</button>
+        <button class="filter-btn" data-filter="consultancy">Startups &amp; Compliance</button>
+      </div>
+
+      <div class="cards-grid" id="cardsGrid">
+        <article class="service-card" data-category="hardware">
+          <img
+            src="https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?auto=format&fit=crop&w=900&q=80"
+            alt="Motherboard CPU socket and internal PC hardware"
+          />
+          <div class="service-body">
+            <div class="service-tag">Hardware Diagnostics</div>
+            <h3>Computer Hardware Repairs</h3>
+            <p>Board-level and component diagnostics for desktop fleets, laptops, power supplies, storage drives, and computer lab workstations.</p>
+            <ul class="spec-list">
+              <li>Thermal, RAM, storage &amp; PSU fault isolation</li>
+              <li>Workstation refurbishment &amp; OS tuning</li>
+              <li>On-site lab &amp; office hardware maintenance</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="service-card" data-category="peripherals">
+          <img
+            src="https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=900&q=80"
+            alt="Dual monitor workstation setup with peripherals"
+          />
+          <div class="service-body">
+            <div class="service-tag">Equipment Supply</div>
+            <h3>Peripherals &amp; Office Hardware</h3>
+            <p>Practical hardware procurement matched to real daily workloads without overspending on unnecessary specs.</p>
+            <ul class="spec-list">
+              <li>Desktops, laptops, dual-monitor setups &amp; docks</li>
+              <li>Commercial printers, scanners &amp; consumables</li>
+              <li>Keyboards, mice, UPS backup &amp; external storage</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="service-card" data-category="network">
+          <img
+            src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=900&q=80"
+            alt="Server rack switches and network patch cables"
+          />
+          <div class="service-body">
+            <div class="service-tag">Infrastructure</div>
+            <h3>IT Infrastructure Audits &amp; Networking</h3>
+            <p>Comprehensive technical audits and structured local network rollouts built for stability and clean management.</p>
+            <ul class="spec-list">
+              <li>Full workstation &amp; network health reporting</li>
+              <li>Structured cabling, switches, routers &amp; Wi-Fi</li>
+              <li>Microsoft 365 tenant, DNS &amp; email security</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="service-card" data-category="web">
+          <img
+            src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=80"
+            alt="Laptop running web development and UI layout tools"
+          />
+          <div class="service-body">
+            <div class="service-tag">Digital Presence</div>
+            <h3>Website Development &amp; E-Marketing</h3>
+            <p>Clean, responsive websites engineered to load fast on mobile and desktop with zero bloated recurring software overhead.</p>
+            <ul class="spec-list">
+              <li>Custom corporate &amp; institutional websites</li>
+              <li>Domain setup, SSL, DNS &amp; fast static hosting</li>
+              <li>Search visibility &amp; practical digital marketing</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="service-card" data-category="consultancy">
+          <img
+            src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=900&q=80"
+            alt="Corporate documentation, planning and compliance files"
+          />
+          <div class="service-body">
+            <div class="service-tag">Business &amp; Institutions</div>
+            <h3>Startups, Fire Clearance &amp; MQA Support</h3>
+            <p>Structured operational support for launching businesses and registering training institutions in Mauritius.</p>
+            <ul class="spec-list">
+              <li>Business startup setup &amp; operational workflows</li>
+              <li>Premises layout &amp; fire clearance compliance</li>
+              <li>MQA institutional &amp; programme accreditation</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Visual Hardware & Peripherals Bento -->
+    <section id="hardware">
+      <div class="section-header">
+        <div>
+          <div class="section-kicker">Inside the Bench</div>
+          <h2>Real Hardware, Real Workstations</h2>
+        </div>
+        <p>From bare motherboards and lab diagnostics to multi-screen offices and structured racks.</p>
+      </div>
+
+      <div class="bento-grid">
+        <div class="bento-item span-7">
+          <img
+            src="https://images.unsplash.com/photo-1563770660941-20978e870e26?auto=format&fit=crop&w=1100&q=80"
+            alt="Technician inspecting computer hardware and electronics"
+          />
+          <div class="bento-overlay">
+            <h3>Component-Level Diagnostics &amp; Lab Audits</h3>
+            <p>Multi-unit hardware testing for offices, colleges, and institutions—identifying failing drives, memory bottlenecks, and power issues before downtime hits.</p>
+          </div>
+        </div>
+
+        <div class="bento-item span-5">
+          <img
+            src="https://images.unsplash.com/photo-1612815154858-60aa4c59eaa6?auto=format&fit=crop&w=900&q=80"
+            alt="Office printer and document hardware"
+          />
+          <div class="bento-overlay">
+            <h3>Printers &amp; Office Peripherals</h3>
+            <p>Bulk and single-unit printer rollouts, driver configuration, network sharing, and dependable peripheral supply.</p>
+          </div>
+        </div>
+
+        <div class="bento-item span-5">
+          <img
+            src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&fit=crop&w=900&q=80"
+            alt="Ethernet patch panel and network switches"
+          />
+          <div class="bento-overlay">
+            <h3>Structured Cabling &amp; Switching</h3>
+            <p>Clean rack layouts, labeled patch panels, reliable routers, and high-coverage enterprise Wi-Fi.</p>
+          </div>
+        </div>
+
+        <div class="bento-item span-7">
+          <img
+            src="https://images.unsplash.com/photo-1593640408182-31c70c8268f5?auto=format&fit=crop&w=1100&q=80"
+            alt="Clean custom PC and dual monitor desk setup"
+          />
+          <div class="bento-overlay">
+            <h3>Custom Workstations &amp; Multi-Monitor Desks</h3>
+            <p>Ergonomic, high-speed workstation builds tailored for administration, engineering, training labs, and creative production.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Web Building Showcase -->
+    <section id="web">
+      <div class="section-header">
+        <div>
+          <div class="section-kicker">Web Engineering</div>
+          <h2>Building Websites That Perform</h2>
+        </div>
+        <p>Hand-crafted responsive websites built with clean code, crisp visual hierarchy, and fast global delivery.</p>
+      </div>
+
+      <div class="web-panel">
+        <div class="browser-window">
+          <div class="browser-top">
+            <div class="dots"><span></span><span></span><span></span></div>
+            <div class="url-pill">https://www.onefive.solutions</div>
+            <span style="font-size:0.75rem; color:#22c55e;">● HTTPS</span>
+          </div>
+          <img
+            src="https://images.unsplash.com/photo-1547658719-da2b51169166?auto=format&fit=crop&w=1000&q=80"
+            alt="Modern responsive website UI and front-end code"
+          />
+        </div>
+
+        <div>
+          <h3 style="font-size:1.5rem; margin-bottom:0.65rem;">From Domain &amp; DNS to Live Launch</h3>
+          <p style="color:var(--text-secondary); font-size:0.95rem;">
+            We build modern corporate websites, institutional portals, and landing pages engineered
+            for speed, mobile responsiveness, and easy ownership.
+          </p>
+
+          <div class="web-features">
+            <div class="web-feat">
+              <strong>Custom Front-End &amp; Responsive Design</strong>
+              <span>Tailored layouts built around your real brand identity, hardware, and services.</span>
+            </div>
+            <div class="web-feat">
+              <strong>Domain, DNS, SPF/DKIM &amp; Email Routing</strong>
+              <span>Complete domain configuration so your website and business emails deliver cleanly.</span>
+            </div>
+            <div class="web-feat">
+              <strong>Zero-Bloat Hosting Architecture</strong>
+              <span>Lean static and cloud deployments that stay fast, secure, and cost-effective.</span>
+            </div>
+          </div>
+
+          <a href="#contact" class="btn btn-primary">Start a Website Project</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process -->
+    <section id="process">
+      <div class="section-header">
+        <div>
+          <div class="section-kicker">Execution</div>
+          <h2>How One Five Works</h2>
+        </div>
+        <p>Clear diagnostics, transparent quotes, and direct accountability from start to sign-off.</p>
+      </div>
+
+      <div class="process-grid">
+        <div class="step-card">
+          <div class="step-num">1</div>
+          <h3>Inspect &amp; Audit</h3>
+          <p>We assess your hardware, network topology, website requirements, or compliance checklist on-site or remotely.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">2</div>
+          <h3>Specify &amp; Quote</h3>
+          <p>You get a clear breakdown of parts, peripherals, technical scope, and timeline with no hidden extras.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">3</div>
+          <h3>Build, Repair &amp; Deploy</h3>
+          <p>We execute repairs, assemble workstations, wire networks, build your website, or compile compliance dossiers.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">4</div>
+          <h3>Verify &amp; Support</h3>
+          <p>Every system is stress-tested and handed over with clean documentation and ongoing support when needed.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+      <div class="section-header">
+        <div>
+          <div class="section-kicker">Common Questions</div>
+          <h2>Frequently Asked Questions</h2>
+        </div>
+      </div>
+
+      <div class="faq-list">
+        <details open>
+          <summary>Do you handle both individual computer repairs and full office or school IT audits?</summary>
+          <p>Yes. We diagnose and repair individual desktops and laptops as well as conduct multi-unit hardware and network audits for corporate offices, colleges, and training centers across Mauritius.</p>
+        </details>
+        <details>
+          <summary>Can One Five supply printers, monitors, and workstation peripherals?</summary>
+          <p>Yes. We source, configure, and deploy commercial PCs, monitors, printers, UPS units, keyboards, mice, and networking equipment.</p>
+        </details>
+        <details>
+          <summary>What is included when you build a website for a business?</summary>
+          <p>We handle UI design, responsive HTML/CSS/JS or CMS development, domain and DNS setup, SSL security, business email authentication, and deployment.</p>
+        </details>
+        <details>
+          <summary>How do you assist with startups, fire clearance, and MQA registration?</summary>
+          <p>We guide founders and training institutions through operational setup, premises alignment for fire clearance compliance, and documentation preparation for MQA institutional and programme registration.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+      <div class="contact-grid">
+        <div>
+          <div class="pill-badge">Direct Line</div>
+          <h2 style="font-size:2rem; margin-bottom:0.75rem;">Get in Touch with One Five</h2>
+          <p style="color:var(--text-secondary); font-size:0.97rem;">
+            Send us your hardware issue, procurement list, website brief, or consultancy request and we will get back to you promptly.
+          </p>
+
+          <ul class="contact-details">
+            <li>
+              <strong>Company</strong>
+              One Five (One Five Ltd)
+            </li>
+            <li>
+              <strong>Office Address</strong>
+              Level 2, Everwear Building, Royal Road, Belle Rose, Quatre Bornes, Mauritius
+            </li>
+            <li>
+              <strong>Direct Email</strong>
+              <a href="mailto:hello@onefive.solutions" style="color:#ff6e75; font-weight:600;">hello@onefive.solutions</a>
+            </li>
+            <li>
+              <strong>Web</strong>
+              www.onefive.solutions
+            </li>
+          </ul>
+        </div>
+
+        <form class="inquiry-form" id="inquiryForm">
+          <div class="field">
+            <label for="name">Your Name / Organization</label>
+            <input type="text" id="name" required placeholder="e.g. Jean / Acme Ltd" />
+          </div>
+          <div class="field">
+            <label for="topic">What do you need help with?</label>
+            <select id="topic">
+              <option value="Hardware Repairs & Diagnostics">Hardware Repairs &amp; Diagnostics</option>
+              <option value="Peripherals & Equipment Procurement">Peripherals &amp; Equipment Procurement</option>
+              <option value="IT Infrastructure Audit & Networking">IT Infrastructure Audit &amp; Networking</option>
+              <option value="Website Development & Digital Setup">Website Development &amp; Digital Setup</option>
+              <option value="Startup, Fire Clearance & MQA Compliance">Startup, Fire Clearance &amp; MQA Compliance</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="details">Project or Issue Details</label>
+            <textarea id="details" rows="4" required placeholder="Describe your hardware, network, website, or compliance requirements..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;">Send to hello@onefive.solutions</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-wrap">
+      <div style="display:flex; align-items:center; gap:0.75rem;">
+        <div class="brand-logo-pill" style="height:36px; padding:4px 9px;">
+          <img src="logo-removebg-preview.png" alt="One Five Logo" />
+        </div>
+        <span>© <span id="year"></span> One Five (One Five Ltd). All rights reserved.</span>
+      </div>
+      <div>
+        Belle Rose, Quatre Bornes, Mauritius • <a href="mailto:hello@onefive.solutions" style="color:var(--text-primary);">hello@onefive.solutions</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    // Category filter
+    const filterButtons = document.querySelectorAll(".filter-btn");
+    const serviceCards = document.querySelectorAll("#cardsGrid .service-card");
+
+    filterButtons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        filterButtons.forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        const target = btn.dataset.filter;
+        serviceCards.forEach((card) => {
+          card.style.display = (target === "all" || card.dataset.category === target) ? "flex" : "none";
+        });
+      });
+    });
+
+    // Mailto form builder for static GitHub Pages hosting
+    document.getElementById("inquiryForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const name = document.getElementById("name").value.trim();
+      const topic = document.getElementById("topic").value;
+      const details = document.getElementById("details").value.trim();
+      const subject = encodeURIComponent(`[One Five Inquiry] ${topic} — ${name}`);
+      const body = encodeURIComponent(`Name / Organization: ${name}\nCategory: ${topic}\n\nDetails:\n${details}`);
+      window.location.href = `mailto:hello@onefive.solutions?subject=${subject}&body=${body}`;
+    });
+  </script>
+</body>
+</html>
